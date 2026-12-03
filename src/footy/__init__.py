@@ -1,0 +1,1 @@
+"""Football transfer impact predictor."""
